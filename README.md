@@ -1,6 +1,6 @@
 ## Hey there! 👋
 
-I’m Aybuke, a Mobile Developer based in Turkey.
+I’m Aybuke, a Mobile Developer Engineer based in Turkey.
 
 I specialize in building seamless cross-platform applications with **Flutter** and crafting intuitive user interfaces using **Figma**.
 
